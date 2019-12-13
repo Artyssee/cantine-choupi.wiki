@@ -1,1 +1,16 @@
-Welcome to the cantine-choupi wiki!
+# Welcome to the cantine-choupi wiki!
+
+This is the wiki containing all conventions for the project. 
+
+## Code conventions
+
+The conventions for (S)CSS, JavaScript(ES6) React and Redux are mostly defined in the .eslintrc.json file and the .stylelintrc.json file but are further explained on the [Code conventions](https://github.com/Artyssee/cantine-choupi/wiki/Code-conventions) page. The code conventions also contain the rules for using JSDOC.
+
+## Components
+
+On the [components](https://github.com/Artyssee/cantine-choupi/wiki/Components) page of the wiki, we describe the more difficult components as well as how to use them. Other components are documented by JSDOC as described in the Code conventions paragraph.
+
+## Git flow
+
+The rules of managing the GitHub repository as well as the commit and pull request rules are defined under the [git flow](https://github.com/Artyssee/cantine-choupi/wiki/Git-flow) page. These rules need to be maintained in order to create a comprehensive history of the project and to add a clear structure to commits and pull requests so that they are easy to read for everyone.
+
