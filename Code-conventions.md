@@ -14,6 +14,15 @@ As mentioned on the home page, this project used JSDoc. JSDoc helps to make code
 
 <details>
 <summary>JSDoc</summary>
+
+**About JSDoc**
+
+For this project we use JSDoc. JSDoc is a JavaScript documentation API that can generate documentation for your code. For more information on how to use JSDoc see the [official JSDoc website](https://devdocs.io/jsdoc/). Use the JSDoc comments for code blocks only(functions, classes, etc.) and use normal comments for individual lines. Each code block should at least have the following documentation tags.
+
+- The description of the type of parameters you input for the expected output(see aforementioned JSDoc site)
+- The `@description` tag to describe what the code block does
+- The type of code block(`@function`, `@object` etc.). This is also appliable to const and let.
+- Use the `@exports` tag when documenting JavaScript modules that export anything other than the "exports" object or the `module.exports` property.
 </details>
 
 <details>
