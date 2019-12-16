@@ -4,7 +4,7 @@ This is the wiki containing all conventions for the project.
 
 ## Code conventions
 
-The conventions for (S)CSS, JavaScript(ES6) React and Redux are mostly defined in the .eslintrc.json file and the .stylelintrc.json file but are further explained on the [Code conventions](https://github.com/Artyssee/cantine-choupi/wiki/Code-conventions) page. The code conventions also contain the rules for using JSDOC.
+The conventions for (S)CSS, JEST, JavaScript(ES6), JSDoc, React, Redux and NEXT.js are mostly defined in the .eslintrc.json file and the .stylelintrc.json file but are further explained on the [Code conventions](https://github.com/Artyssee/cantine-choupi/wiki/Code-conventions) page. The code conventions also contain the rules for using JSDOC.
 
 ## Components
 
