@@ -16,11 +16,12 @@ Do not use the `var` keyword to define variables. Only scope with `let`(mutable)
 **Use JSDoc**
 
 As mentioned on the home page, this project used JSDoc. JSDoc helps to make code more readable and can generate documentation used to developers if used correctly.
-</details>
 
 **Test every function**
 
 Use JEST to test every function. Scope the test files to the component.
+
+</details>
 
 <details>
 <summary>JSDoc</summary>
