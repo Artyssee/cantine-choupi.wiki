@@ -1,4 +1,10 @@
+## About the code conventions
+
 This page contains the code conventions for the project. Conventions not mentioned here are enforced by the linter(s) of the project. If changes are made in the linter(s)please add information to the corresponding section.
+
+<details>
+<summary>JEST</summary>
+</details>
 
 <details>
 <summary>ES6</summary>
@@ -11,6 +17,10 @@ Do not use the `var` keyword to define variables. Only scope with `let`(mutable)
 
 As mentioned on the home page, this project used JSDoc. JSDoc helps to make code more readable and can generate documentation used to developers if used correctly.
 </details>
+
+** Test every function
+
+Use JEST to test every function. Scope the test files to the component.
 
 <details>
 <summary>JSDoc</summary>
@@ -27,6 +37,46 @@ For this project we use JSDoc. JSDoc is a JavaScript documentation API that can 
 
 <details>
 <summary>React</summary>
+
+**About React**
+
+For the React code in the project, we expect you to follow a few conventions not specified in the linter. This is to keep the code clean and precise.
+
+1. Don't use class base components. Use functional components instead. Functional components are the new standard in React. For more information, you can check [the official react hooks documentation ](https://reactjs.org/docs/getting-started.html)
+
+2. Don't make a new component when it's not necessary. Make sure when you make a component it's re-usable and used in different places. There is no point in making components for code only used in one place.
+
+3. Don't Repeat Yourself(DRY). Don't write duplicate code. Here's an example of how to tackle code efficiently.
+
+```JavaScript
+const buttons = ['facebook', 'twitter', 'youtube'];
+
+return (
+  <div>
+    {
+      buttons.map( (button) => {
+        return (
+          <IconButton
+            onClick={doStuff( button )}
+            iconClass={button}
+          />
+        );
+      } )
+    }
+  </div>
+);
+```
+
+4. Name the component after the function to make immediately clear what it does.
+
+5. For the component names, you are expected to use capitals. This is the default standard of React. So an example of a component name is `ExampleComponent`.
+
+6. Don't manipulate the state with React in this project. Always use Redux. This way the state will be managed consistently.
+
+7. Always write tests for your code. The code should be predictable and testable to speed up development. Use JEST for testing. Scope the tests to the component.
+
+8. Files related to the component should be kept in the component folder. Use index.js for the main file. SCSS files related to the component should also be kept in the folder of the component. Other files that are more global are in the src > styles folder.
+
 </details>
 
 <details>
@@ -34,5 +84,17 @@ For this project we use JSDoc. JSDoc is a JavaScript documentation API that can 
 </details>
 
 <details>
+<summary>NEXT.js</summary>
+</details>
+
+<details>
 <summary>SASS(SCSS)</summary>
 </details>
+
+## Changelog
+
+For the sake of code quality, we expect you to abide by the rules of the linter that was set up for the project. Alterations to the linter are to be documented from the time this document has been made. Do this by adding to the following table. Write as clearly as possible(Added (Rule), Removed (rule), Changed (rule)).  
+
+| Change  | Reason  | Date     |
+|---------|---------|----------|
+| example | example | example  |
