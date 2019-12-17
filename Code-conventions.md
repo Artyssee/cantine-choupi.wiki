@@ -9,7 +9,7 @@ Jest is a testing library that can be used for React as well as JavaScript. Enzy
 
 **Only test components**
 
-Keep in mind that the contents on a page may change at any given time. It's better to scope your tests to your component and test if that works. You have, of course, to keep in mind every time that a component runs you have to test it again. Before a branch goes to the development branch all tests(you have interacted with) have to pass. If there are tests failing that you are not responsible for discuss it with the person responsible.
+Keep in mind that the contents on a page may change at any given time. It's better to scope your tests to your component and test if that works. You have, of course, to keep in mind every time that a component runs you have to test it again. Before a branch goes to the development branch all tests(you have interacted with) have to pass. If there are tests failing that you are not responsible for, then discuss it with the person responsible.
 
 **Use static data to test**
 
@@ -17,7 +17,7 @@ Create/use static data to test a component. If you don't have the necessary stat
 </details>
 
 <details>
-<summary>ES6</summary>
+<summary>ES6(JavaScript)</summary>
 
 **Try to avoid using `var`**
 
@@ -30,6 +30,10 @@ As mentioned on the home page, this project used JSDoc. JSDoc helps to make code
 **Test every function**
 
 Use JEST to test every function. Scope the test files to the component.
+
+**Don't Repeat Yourself(DRY)**
+
+Don't write duplicate code. Here's an example of how to tackle code efficiently.
 
 </details>
 
