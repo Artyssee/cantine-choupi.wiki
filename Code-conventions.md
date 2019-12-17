@@ -3,7 +3,17 @@
 This page contains the code conventions for the project. Conventions not mentioned here are enforced by the linter(s) of the project. If changes are made in the linter(s)please add information to the corresponding section.
 
 <details>
-<summary>JEST</summary>
+<summary>Jest/Enzyme</summary>
+
+Jest is a testing library that can be used for React as well as JavaScript. Enzyme has also be added to make manipulating and handling the outcome of tests more flexible. Most of the rules have already been defined by Jest but there are some things to keep in mind.
+
+**Only test components**
+
+Keep in mind that the contents on a page may change at any given time. It's better to scope your tests to your component and test if that works. You have, of course, to keep in mind every time that a component runs you have to test it again. Before a branch goes to the development branch all tests(you have interacted with) have to pass. If there are tests failing that you are not responsible for discuss it with the person responsible.
+
+**Use static data to test**
+
+Create/use static data to test a component. If you don't have the necessary static data create some in the Jest file to see the expected response. The initial test does not have to be perfect but needs to be updated in the correct way after you are satisfied with the current result so that the next developer can be sure he/she does not mess up your code.
 </details>
 
 <details>
