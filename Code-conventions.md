@@ -42,7 +42,7 @@ Don't write duplicate code. Here's an example of how to tackle code efficiently.
 
 **About JSDoc**
 
-For this project we use JSDoc. JSDoc is a JavaScript documentation API that can generate documentation for your code. For more information on how to use JSDoc see the [official JSDoc website](https://devdocs.io/jsdoc/). Use the JSDoc comments for code blocks only(functions, classes, etc.) and use normal comments for individual lines. Each code block should at least have the following documentation tags.
+For this project we use JSDoc. JSDoc is a JavaScript documentation API that can generate documentation for your code. For more information on how to use JSDoc see the [official JSDoc website](https://devdocs.io/jsdoc/). Use the JSDoc comments for code blocks only(functions, classes, etc.) and use normal comments for individual lines. Only write comments for the code blocks that are difficult to understand to keep the code clean. Each code block should at least have the following documentation tags.
 
 - The description of the type of parameters you input for the expected output(see aforementioned JSDoc site)
 - The `@description` tag to describe what the code block does
@@ -100,10 +100,45 @@ return (
 
 <details>
 <summary>NEXT.js</summary>
+
+This is a placeholder for the code conventions for NEXT.js. The conventions are pretty straightforward and are accessible on [the NEXT.js website](https://nextjs.org/docs).
 </details>
 
 <details>
 <summary>SASS(SCSS)</summary>
+
+**SCSS conventions**
+
+For SASS(SCSS) the conventions are all pretty much defined in the .stylelintrc file. There are some rules however on how to use the different parts of SASS to optimize the project.
+
+1. Use modules instead of import if not all the contents of a file are to be used.
+
+instead @import `'variables'` do `@use 'variables'`. That way you can choose which variables to use like this `background-color: variables.$primary-color;`
+
+2. Nest no more than 2 levels deep.
+
+Correct example:
+
+```SCSS
+.test {
+	color: #fff;
+
+	&.todos {
+		color: #000;
+
+		&deviant {
+			color: #999;
+		}
+      }
+}
+```
+
+3. store values like colors used more than once/used over multiple files in a variable
+
+4. Style from mobile-first. That means the media queries will be for tablets, desktop, desktop-large, etc(upwards). If you add a new media-query to the project document the change.
+
+5. Document the code only if it's unclear what is happening. This way the code stays clean.
+
 </details>
 
 ## Changelog
