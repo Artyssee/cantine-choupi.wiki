@@ -96,6 +96,11 @@ return (
 
 <details>
 <summary>Redux</summary>
+
+**About Redux**
+
+Redux is pretty opinionated and doesn't require many conventions. We do expect you to keep the actions, reducers, and stores in separate folders but the project has already been set up for that. Keep in mind to make diffrent actions, stores, and reducers for different subjects. If anything changes in the code conventions we mention this in an update.
+ 
 </details>
 
 <details>
