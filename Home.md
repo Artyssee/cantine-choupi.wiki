@@ -14,3 +14,6 @@ On the [components](https://github.com/Artyssee/cantine-choupi/wiki/Components) 
 
 The rules of managing the GitHub repository as well as the commit and pull request rules are defined under the [git flow](https://github.com/Artyssee/cantine-choupi/wiki/Git-flow) page. These rules need to be maintained in order to create a comprehensive history of the project and to add a clear structure to commits and pull requests so that they are easy to read for everyone.
 
+## Website design
+
+On the website design page, you can find all the information concerning the design of the website as well as the reason for those choices. Changes to this page are always to be documented.
