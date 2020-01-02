@@ -118,8 +118,6 @@ For SASS(SCSS) the conventions are all pretty much defined in the .stylelintrc f
 
 1. Use modules instead of import if not all the contents of a file are to be used.
 
-instead @import `'variables'` do `@use 'variables'`. That way you can choose which variables to use like this `background-color: variables.$primary-color;`
-
 2. Nest no more than 2 levels deep.
 
 Correct example:
@@ -153,3 +151,4 @@ For the sake of code quality, we expect you to abide by the rules of the linter 
 | Change  | Reason  | Date     |
 |---------|---------|----------|
 | Added stylelint rule `scss/at-rule-no-unknown` and disabled the `at-rule-no-unknown` for it to work | This was done to allow for @rules(@mixin, @import) in SCSS to cause linting errors. The stylelint extension says it doesn't recognize the rule but everything works fine. | 2-1-2020  |
+| Removed @use rule since it's not supported in node sass | Removed the @rule for SASS since it's not supported in node-sass | 2-1-2020  |
