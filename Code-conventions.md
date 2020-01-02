@@ -152,4 +152,4 @@ For the sake of code quality, we expect you to abide by the rules of the linter 
 
 | Change  | Reason  | Date     |
 |---------|---------|----------|
-| example | example | example  |
+| Added stylelint rule `scss/at-rule-no-unknown` and disabled the `at-rule-no-unknown` for it to work | This was done to allow for @rules(@mixin, @import) in SCSS to cause linting errors. The stylelint extension says it doesn't recognize the rule but everything works fine. | 2-1-2020  |
